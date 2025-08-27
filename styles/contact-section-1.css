@@ -1,0 +1,83 @@
+/*
+section#contact-section-1{
+    padding-top: 8rem;
+
+    .content{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4rem;
+
+        .left-side{
+            
+            & > p{
+                margin-block: 3rem;
+            }
+
+            & > div{
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+
+                div{
+                    background-color: lighten($dark-color, 10);
+                    padding: 2rem;
+                    text-align: center;
+                    font-weight: bold;
+
+                    i{
+                        color: $secondary-color;
+                        font-size: 3rem;
+                    }
+                    h3{
+                        margin-top: 1rem;
+                        font-size: 2rem;
+                        font-weight: bold;
+                    }
+                }
+            }
+
+        }
+
+        .right-side{
+            & > div {
+                background-color: lighten($dark-color, 10%);
+                padding: 2.5rem;
+                height: 100%;
+
+                p{
+                    margin-block: 2rem;
+                    color: $mid-light-color;
+                }
+                form{
+                    input, textarea{
+                        display: block;
+                        width: 100%;
+                        padding: 1rem;
+                        margin-bottom: 1rem;
+                        background-color: transparent;
+                        border: 2px solid $primary-color;
+                        color: #fff;
+
+                        &::placeholder{
+                            color: $mid-light-color;
+                        }
+
+                        &:focus{
+                            border-color:$secondary-color;
+                        }
+                    }
+
+                    button{
+                        padding: 1rem 2rem;
+                        color: #fff;
+                        
+                    }
+                }
+            }
+            
+        }
+    }
+}
+
+
+*/
